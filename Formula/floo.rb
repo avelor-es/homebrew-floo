@@ -2,28 +2,28 @@
 class Floo < Formula
   desc "Deploy from anywhere — floo agent + token-scoped deploy CLI"
   homepage "https://github.com/avelor-es/floo"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/avelor-es/floo/releases/download/v0.2.0/floo-darwin-arm64"
-      sha256 "24546ddc4ab6ab8d89e73b3b51a3d8f55b8f6f171ead8d142508cd43748fdb91"
+      url "https://github.com/avelor-es/floo/releases/download/v0.2.1/floo-darwin-arm64"
+      sha256 "19f300725e5fc61330f482fc7de208598a2d455686bac6d4ac70e30dd099dcc7"
     end
     on_intel do
-      url "https://github.com/avelor-es/floo/releases/download/v0.2.0/floo-darwin-x64"
-      sha256 "9324ca4ab138f0c87048e91c3fe93665e7b97d4edc63a3afb9df12de6735c607"
+      url "https://github.com/avelor-es/floo/releases/download/v0.2.1/floo-darwin-x64"
+      sha256 "f0199c043b5397d5480ed9d59c8abe7f08706711d299443c49036d20d014194f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/avelor-es/floo/releases/download/v0.2.0/floo-linux-arm64"
-      sha256 "4ba1de35771f8c791231dbfe3128acfefaadd02e706c956f56b9d957b6549a72"
+      url "https://github.com/avelor-es/floo/releases/download/v0.2.1/floo-linux-arm64"
+      sha256 "6c6d8f489dadae41a3f8f46c0c61142455b85d0803d0b8a566239bd6ed757a32"
     end
     on_intel do
-      url "https://github.com/avelor-es/floo/releases/download/v0.2.0/floo-linux-x64"
-      sha256 "f21622e0d6ccbcd0289ca25d1fa5fae69d43a11dc544c5da090efb8d512c44d0"
+      url "https://github.com/avelor-es/floo/releases/download/v0.2.1/floo-linux-x64"
+      sha256 "37d6d1c93799d82edb4c7193722ec5bc6d9f2c93d32ae323ed2418c2e57b44ce"
     end
   end
 
